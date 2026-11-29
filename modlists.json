@@ -70,7 +70,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/InTheBottle/HexRim/refs/heads/main/Resources/HexRim.png",
       "readme": "https://github.com/InTheBottle/HexRim/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/HexRim.wabbajack_605dcb56-5a40-4706-9d6c-97014deeeb4f",
+      "download": "https://authored-files.wabbajack.org/HexRim.wabbajack_66e85a1a-03ff-4eb9-90ef-ffc38fb1af29",
       "machineURL": "BottleRim",
       "discordURL": "https://discord.gg/bottled",
       "websiteURL": "",
@@ -82,17 +82,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "T5Lg7SD+tYI=",
-      "Size": 1611277713,
-      "NumberOfArchives": 1922,
-      "SizeOfArchives": 151414484696,
-      "NumberOfInstalledFiles": 410953,
-      "SizeOfInstalledFiles": 264518883363,
-      "TotalSize": 415933368059
+      "Hash": "/Rxs66nWLEY=",
+      "Size": 1611326417,
+      "NumberOfArchives": 1917,
+      "SizeOfArchives": 151400551393,
+      "NumberOfInstalledFiles": 410830,
+      "SizeOfInstalledFiles": 264495049582,
+      "TotalSize": 415895600975
     },
-    "version": "1.6.0",
+    "version": "1.6.1",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-11-28T22:04:58.5858123Z",
+    "dateUpdated": "2026-11-29T21:03:05.9904471Z",
     "repositoryName": ""
   }
 ]
